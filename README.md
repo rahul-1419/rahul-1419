@@ -1,6 +1,3 @@
-## Hi there 👋
-
-
 <h1 align="center">Hi 👋, I'm Rahul Chaudhari</h1>
 <h3 align="center">A passionate Data Science, Data Analytics, ML engineer from India</h3>
 
