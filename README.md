@@ -1,33 +1,50 @@
-<h1 align="center">Hi 👋, I'm Rahul Chaudhari</h1>
-<h3 align="center">A passionate Data Science, Data Analytics, ML engineer from India</h3>
+# Hi, I'm Rahul Chaudhari
 
-- 🔭 I’m currently working on [MLOps](https://github.com/rahul-1419/Movie_recommendation_system)
+**Aspiring Data Analyst | SQL · Python · Power BI**
 
-- 🌱 I’m currently learning **AI, Automation, Robotics**
+I build portfolio projects that turn business questions into data analysis, dashboards, and practical recommendations. My current focus is retail, e-commerce, and supply chain operations.
 
-- 📫 How to reach me **rahul190502@gmail.com**
+I'm a 2024 Electronics and Communication Engineering graduate, and I've completed the Data Science Pro Program. I'm seeking an entry-level Data Analyst opportunity.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/rahul140503" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/rahul140503" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/394340" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="394340" height="30" width="40" /></a>
-</p>
+[Connect on LinkedIn](https://www.linkedin.com/in/rahul140503/)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Featured analytics projects
 
+| Project | Business question | Work to explore |
+| --- | --- | --- |
+| **[E-commerce Delivery & Cancellation Analysis](https://github.com/rahul-1419/Delivery_Optimization_analysis)** | Which Brazilian regions should be prioritized for fulfillment investigation? | Analysis of 99,441 Olist orders, a PostgreSQL warehouse, data quality checks, statistical analysis, and a three-page Power BI dashboard. |
+| **[Supply Chain Analysis](https://github.com/rahul-1419/Supply_Chain_Analysis)** | Where do delivery delays, inventory imbalances, and costs need attention? | Python exploration, MySQL analysis, and Power BI dashboards covering delivery, stock, and profitability. |
+| **[Customer Shopping Behavior](https://github.com/rahul-1419/Customer_Trends-analysis)** | How do customer segments, subscriptions, and discounts relate to purchasing behavior? | Cleaning and exploration of 3,900 purchase records, PostgreSQL queries, and a dashboard summary. |
+| **[Music Store SQL Analysis](https://github.com/rahul-1419/SQL_Music_Store_analytics)** | Which customers, markets, and genres contribute the most to sales? | Relational SQL analysis using joins, aggregations, CTEs, and window functions. |
 
-<!--
-**rahul-1419/rahul-1419** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+These are portfolio case studies. Recommendations represent analytical proposals, rather than measured results from business implementation.
 
-Here are some ideas to get you started:
+## Project spotlight: e-commerce delivery
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+The delivery project connects data preparation with operational decisions: build a warehouse, check data quality, compare regional performance, and prioritize areas for further investigation.
+
+[![Power BI executive overview of the Olist delivery analysis](https://raw.githubusercontent.com/rahul-1419/Delivery_Optimization_analysis/main/docs/dashboard_page_1.png)](https://github.com/rahul-1419/Delivery_Optimization_analysis)
+
+[Read the case study](https://github.com/rahul-1419/Delivery_Optimization_analysis#readme) · [Explore the analysis scripts](https://github.com/rahul-1419/Delivery_Optimization_analysis/tree/main/scripts) · [View the analysis outputs](https://github.com/rahul-1419/Delivery_Optimization_analysis/tree/main/data/report)
+
+## Skills used in my projects
+
+| Area | Tools and methods |
+| --- | --- |
+| Querying and databases | SQL, PostgreSQL, MySQL, joins, CTEs, window functions |
+| Data preparation and exploration | Python, pandas, NumPy, data cleaning, validation, exploratory analysis |
+| Dashboards and reporting | Power BI, DAX, data modeling, data visualization |
+| Statistical analysis | SciPy, correlation, chi-square tests, interpretation of effect sizes |
+| Business analysis | KPI definition, segmentation, regional comparisons, prioritization, recommendations |
+
+## What I'm developing next
+
+- Stronger business understanding: connecting revenue, costs, customer behavior, and operational performance.
+- Deeper SQL skills and clearer explanations of analytical assumptions.
+- More reproducible projects with documented data sources, setup steps, and limitations.
+
+## Let's connect
+
+I'm interested in entry-level Data Analyst roles and opportunities to contribute to retail, e-commerce, or supply chain analytics.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/rahul140503/)
